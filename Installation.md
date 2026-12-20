@@ -20,8 +20,7 @@ pip install rich                  # any distro
 <pre><code class="language-bash">git clone https://github.com/tinnth7/neollama
 cd neollama
 chmod +x neollama.sh
-./neollama.sh search               # grab a model
-./neollama.sh
+./neollama.sh <path to model gguf>
 </code></pre>
 <h2>Folder layout</h2>
 <p>Everything lives next to <code>neollama.sh</code>:</p>
